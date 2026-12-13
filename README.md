@@ -5,9 +5,9 @@ Gerasimos Chatzopoulos | Advanced Customer Analytics | Athens University of Econ
 
 ## Project reports
 
-- **[Research Report - All 10 Segmentation Steps (HTML)](https://ger-chatz.github.io/HM-Customer-Segmentation/HM_Report.html)** - Main academic report and required deliverable.
+- **[Research Report - All 10 Segmentation Steps (HTML)](https://ger-chatz.github.io/HM-Customer-Segmentation/HM_Report.html)** - Main academic report in HTML.
 - **[Interactive Report](https://ger-chatz.github.io/HM-Customer-Segmentation/HM_Interactive_Report.html)** - Interactive charts and results.
-- [Research Report (PDF)](HM_Report.pdf) - Print-friendly version of the academic report.
+- [Research Report (PDF)](HM_Report.pdf) - Main academic report in PDF (print friendly).
 - [Python Notebook - Complete Analysis](HM_Research_Notebook_Code.ipynb) - Code, experiments, saved outputs and methodological decisions.
 
 The HTML links above open the published reports directly in the browser through GitHub Pages. Alternatively, download the HTML files from the repository and open them locally.
