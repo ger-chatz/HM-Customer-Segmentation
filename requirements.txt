@@ -1,0 +1,12 @@
+# Python dependencies for Google Colab. Original runtime versions were not pinned.
+duckdb
+pandas
+numpy
+matplotlib
+scikit-learn
+scipy
+joblib
+threadpoolctl
+hdbscan
+pyarrow
+ipython
