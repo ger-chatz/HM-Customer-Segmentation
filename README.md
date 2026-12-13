@@ -3,6 +3,15 @@
 **From style loyalty to colour exploration**  
 Gerasimos Chatzopoulos | Advanced Customer Analytics | Athens University of Economics and Business (AUEB)
 
+## Project reports
+
+- **[Research Report - All 10 Segmentation Steps (HTML)](https://ger-chatz.github.io/HM-Customer-Segmentation/HM_Report.html)** - Main academic report and required deliverable.
+- **[Interactive Report](https://ger-chatz.github.io/HM-Customer-Segmentation/HM_Interactive_Report.html)** - Interactive charts and results.
+- [Research Report (PDF)](HM_Report.pdf) - Print-friendly version of the academic report.
+- [Python Notebook - Complete Analysis](HM_Research_Notebook_Code.ipynb) - Code, experiments, saved outputs and methodological decisions.
+
+The HTML links above open the published reports directly in the browser through GitHub Pages. Alternatively, download the HTML files from the repository and open them locally.
+
 ## Business objective
 
 > I want customers who keep rebuying a style to buy another colour of that style.
@@ -40,14 +49,15 @@ An additional critical review compares opportunity-based and RFM-plus-colour seg
 
 **Recommendation:** Test reactivation and relevant alternative-colour recommendations in a randomized pilot for the Short-cycle group, while using different messages for the other groups. The dataset does not establish campaign uplift, current inventory, contact permission or true campaign profitability.
 
-## Files
+## Repository files
 
 | File | Purpose |
 |---|---|
-| [HM_Final_Research_Notebook.ipynb](HM_Final_Research_Notebook.ipynb) | Complete Python analysis with saved outputs, decisions and additional experiments |
-| [HM_Research_Report_Clear.pdf](HM_Research_Report_Clear.pdf) | Main academic report, organized around the ten steps |
-| [HM_Final_Interactive_Report_Updated.html](HM_Final_Interactive_Report_Updated.html) | Interactive report; download and open locally in a web browser |
-| [report_source/](report_source/) | R Markdown source and figures for reproducing the academic report |
+| [HM_Research_Notebook_Code.ipynb](HM_Research_Notebook_Code.ipynb) | Complete Python analysis with saved outputs, decisions and additional experiments |
+| [HM_Report.html](HM_Report.html) | Required academic HTML report documenting all ten segmentation steps |
+| [HM_Report.pdf](HM_Report.pdf) | PDF version of the academic report |
+| [HM_Interactive_Report.html](HM_Interactive_Report.html) | Supplementary interactive presentation |
+| [README.md](README.md) | Project documentation and reproduction instructions |
 | [requirements.txt](requirements.txt) | Python dependencies for the Colab analysis |
 
 ## Reproduction
@@ -56,14 +66,14 @@ An additional critical review compares opportunity-based and RFM-plus-colour seg
 
 1. Download `articles.csv`, `customers.csv` and `transactions_train.csv` from the linked Kaggle dataset, subject to its access conditions. CSV files or ZIP archives containing the original CSV filenames are accepted by the notebook.
 2. Put the three inputs in one Google Drive folder named `HM_data` or `HM`, directly under `MyDrive`.
-3. Open `HM_Final_Research_Notebook.ipynb` in Google Colab. If dependencies are missing, install the packages listed in `requirements.txt` in the Colab runtime.
+3. Open `HM_Research_Notebook_Code.ipynb` in Google Colab. If dependencies are missing, install the packages listed in `requirements.txt` in the Colab runtime.
 4. Execute the notebook in order from the first setup cell to rebuild the analysis. It mounts Google Drive and writes reusable checkpoints under `checkpoints_v1` in the data folder. For an existing set of matching checkpoints, follow the resume instructions in the notebook instead. The raw data and checkpoints are intentionally excluded from this repository.
 
 The saved notebook already contains the completed outputs. A full rerun is computationally demanding and requires sufficient Drive and Colab storage. Package versions are not pinned to the original Colab environment; minor numerical or compatibility differences may arise. The original model and its conclusions were frozen before the temporal evaluation.
 
-### Academic report (RStudio)
+### Academic and interactive reports
 
-Open `report_source/HM_Research_Report.Rmd` with its accompanying `figures/` folder in place. Use Knit to PDF or Knit to HTML. The report uses saved results and figures; it does not rerun the analysis or require the original data. Rendering requires R, `rmarkdown`, `knitr`, Pandoc and, for PDF, a working LaTeX distribution. The supplied PDF is ready to read without any software setup beyond a PDF viewer.
+The academic report was prepared in R Markdown using the completed Python analysis and saved figures. The HTML and PDF versions are already rendered. No R installation, original datasets or model training are required to read them. The interactive report can also be opened locally in a web browser after downloading it.
 
 ## References and scope
 
